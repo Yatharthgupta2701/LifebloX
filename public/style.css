@@ -1,99 +1,111 @@
+/* ─── Fonts ─────────────────────────── */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
 
+/* ─── Base ──────────────────────────── */
 body {
-    font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ─── Navbar ────────────────────────── */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
 
 .nav-item.dropdown:hover .dropdown-menu {
-    display: block;
-    margin-top: 0;
+  display: block;
+  margin-top: 0;
 }
 
-.btn:hover{
-    background-color: white;
-    color: red;
-}
-
-
-.gradient-background {
-    background: linear-gradient(135deg, #fff1f1, #ffe4e4, #ffc5c5);
-    background-size: 200% 200%;
-    animation: gradient-animation 10s ease infinite;
-}
-
-@keyframes gradient-animation {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
+/* ─── Buttons ───────────────────────── */
+.btn:hover {
+  background-color: white;
+  color: red;
 }
 
 .hover-bg-danger:hover {
-    background-color: #B71C1C !important; /* Bootstrap 'danger' red */
-    color: white !important;
+  background-color: #b71c1c !important;
+  color: white !important;
 }
 
-.dRegisterBody{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 100vh;
-    background-color: #f8f9fa;
+/* ─── Gradient Background ───────────── */
+.gradient-background {
+  background: linear-gradient(135deg, #fff1f1, #ffe4e4, #ffc5c5);
+  background-size: 200% 200%;
+  animation: gradient-animation 10s ease infinite;
 }
 
-.dContainer{
-    max-width: 500px;
-    width: 100%;
+@keyframes gradient-animation {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
-@media (max-width: 576px) {
-    .dContainer {
-        padding: 15px;
-        box-shadow: none;
-    }
-}
-.navbar {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background-color: rgba(255, 255, 255, 0.9);
-    backdrop-filter: blur(10px);
-    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-}
-.service-card {
-    background-color: #ffffff;
-    border: 1px solid #eee;
-    border-radius: 15px;
-    padding: 2rem;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-.service-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-}
-.service-card .icon {
-    font-size: 3rem;
-    color: #dc3545; /* Bootstrap danger red */
-}
-
+/* ─── Section Heading ───────────────── */
 .section-heading {
-    text-align: center;
-    margin-bottom: 2.5rem; /* Adds space below the heading */
+  text-align: center;
+  margin-bottom: 2.5rem;
 }
 
 .section-heading h3 {
-    display: inline-block;
-    background-color: #dc3545;
-    color: #ffffff;
-    padding: 0.75rem 4rem; /* Changed 2.5rem to 4rem for more width */
-    border-radius: 50px;
-    font-weight: 600;
-    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
-    text-transform: uppercase;
-    letter-spacing: 1px;
+  display: inline-block;
+  background-color: #dc3545;
+  color: #ffffff;
+  padding: 0.75rem 4rem;
+  border-radius: 50px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
+/* ─── Service Cards ─────────────────── */
+.service-card {
+  background-color: #ffffff;
+  border: 1px solid #eee;
+  border-radius: 15px;
+  padding: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.service-card .icon {
+  font-size: 3rem;
+  color: #dc3545;
+}
+
+/* ─── Carousel ──────────────────────── */
 .carousel-caption {
-    background-color: rgba(0, 0, 0, 0.5);
-    border-radius: 10px;
-    padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+/* ─── Register Page ─────────────────── */
+.dRegisterBody {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.dContainer {
+  max-width: 500px;
+  width: 100%;
+}
+
+@media (max-width: 576px) {
+  .dContainer {
+    padding: 15px;
+    box-shadow: none;
+  }
 }
